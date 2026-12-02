@@ -580,3 +580,59 @@ body.scenic-archive .scenic-footer {
   color: #94a3b8;
   margin-top: 0;
 }
+
+/* =========================================================
+   Resume Viewer Page (resume.html)
+   ========================================================= */
+.resume-page-wrap {
+  padding: 40px 0 64px;
+}
+
+.resume-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.resume-sheets {
+  display: grid;
+  gap: 28px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.resume-sheet {
+  background: var(--surface);
+  border: 1px solid rgba(2, 6, 23, 0.08);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  margin: 0;
+}
+
+.resume-sheet img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media print {
+  .site-header,
+  .resume-toolbar,
+  .site-footer {
+    display: none;
+  }
+
+  .resume-page-wrap {
+    padding: 0;
+  }
+
+  .resume-sheet {
+    box-shadow: none;
+    border: none;
+    page-break-after: always;
+  }
+}
