@@ -585,7 +585,7 @@ body.scenic-archive .scenic-footer {
    Resume Viewer Page (resume.html)
    ========================================================= */
 .resume-page-wrap {
-  padding: 40px 0 64px;
+  padding: 36px 0 64px;
 }
 
 .resume-toolbar {
@@ -594,13 +594,15 @@ body.scenic-archive .scenic-footer {
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  margin-bottom: 24px;
+  max-width: 780px;
+  margin: 0 auto 24px;
 }
 
 .resume-sheets {
   display: grid;
   gap: 28px;
-  max-width: 900px;
+  max-width: 780px;
+  width: 100%;
   margin: 0 auto;
 }
 
@@ -611,28 +613,86 @@ body.scenic-archive .scenic-footer {
   box-shadow: var(--shadow-lg);
   overflow: hidden;
   margin: 0;
+  padding: 12px;
 }
 
 .resume-sheet img {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
+  border-radius: 6px;
 }
 
-@media print {
-  .site-header,
-  .resume-toolbar,
-  .site-footer {
-    display: none;
+@media (max-width: 600px) {
+  .resume-page-wrap {
+    padding: 24px 0 48px;
   }
 
-  .resume-page-wrap {
-    padding: 0;
+  .resume-sheets {
+    gap: 18px;
   }
 
   .resume-sheet {
-    box-shadow: none;
+    padding: 6px;
+    border-radius: 10px;
+  }
+}
+
+@media print {
+  @page {
+    margin: 0.35in;
+  }
+
+  html,
+  body {
+    background: #ffffff;
+    height: auto;
+  }
+
+  .site-header,
+  .resume-toolbar,
+  .site-footer {
+    display: none !important;
+  }
+
+  .container.resume-page-wrap {
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+  .resume-sheets {
+    display: block;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .resume-sheet {
+    background: transparent;
     border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .resume-sheet:first-child {
     page-break-after: always;
+    break-after: page;
+  }
+
+  .resume-sheet img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 9.8in;
+    object-fit: contain;
+    border-radius: 0;
   }
 }
