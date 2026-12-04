@@ -28,14 +28,18 @@
       </section>
 
       <section class="scenic-grid" aria-label="Past scenic art projects">
-        <!-- Card 1 -->
+        <!-- Card 1: HBO -->
         <article
           class="scenic-card"
           data-title="Home Box Office (HBO)"
           data-description="Red Carpet premiers for HBO brought projects to life for Girls, Boardwalk Empire and Game of Thrones. Each project created space for cast, directors, and creative teams to come together to celebrate, and support milestones of hard work as fans get to cheer along the sidelines with a front-row view of the action."
-          data-photos='["images/hbo/boardwalk-empire/boardwalk-band.png", "images/hbo/boardwalk-empire/boardwalk-empire.png"]'>
-          <button type="button" class="scenic-thumb-btn" aria-label="View more photos for Scenic Project One">
-            <img class="scenic-thumb" src="images/hbo/game-of-thrones/got-1a.png" alt="Scenic Project One preview">
+          data-photos='[
+            "images/hbo/game-of-thrones/got-1a.png",
+            "images/hbo/boardwalk-empire/boardwalk-band.png",
+            "images/hbo/boardwalk-empire/boardwalk-empire.png"
+          ]'>
+          <button type="button" class="scenic-thumb-btn" aria-label="View more photos for Home Box Office (HBO)">
+            <img class="scenic-thumb" src="images/hbo/game-of-thrones/got-1a.png" alt="Home Box Office (HBO) scenic project preview">
           </button>
           <div class="scenic-card-body">
             <h2>HBO</h2>
@@ -84,6 +88,7 @@
       </section>
     </main>
 
+    <!-- Project Gallery Modal with Uniform Stage, Hover/Click Zoom & Scrollable Filmstrip -->
     <div class="scenic-modal" id="scenicModal" role="dialog" aria-modal="true" aria-labelledby="scenicModalTitle">
       <div class="scenic-modal-panel">
         <div class="scenic-modal-top">
@@ -91,7 +96,29 @@
           <button type="button" class="glass-cta glass-cta-sm scenic-close-btn" id="scenicCloseBtn">Close</button>
         </div>
         <p id="scenicModalDesc" class="scenic-modal-desc"></p>
-        <div class="scenic-modal-photos" id="scenicModalPhotos"></div>
+
+        <div class="scenic-viewer">
+          <button
+            type="button"
+            class="scenic-stage-btn"
+            id="scenicStageBtn"
+            aria-label="Toggle full uncropped / up-close view of current photo">
+            <img id="scenicStageImg" src="" alt="" class="scenic-stage-img">
+            <span class="scenic-stage-badge" id="scenicZoomBadge">Click image for full / up-close view</span>
+          </button>
+
+          <div class="scenic-stage-meta">
+            <span id="scenicPhotoCaption" class="scenic-photo-caption"></span>
+            <div class="scenic-stage-controls">
+              <button type="button" class="glass-cta glass-cta-sm" id="scenicPrevBtn">← Prev</button>
+              <span class="scenic-photo-counter" id="scenicPhotoCounter">1 / 1</span>
+              <button type="button" class="glass-cta glass-cta-sm" id="scenicNextBtn">Next →</button>
+            </div>
+          </div>
+
+          <div class="scenic-filmstrip" id="scenicFilmstrip" aria-label="Project photo thumbnails"></div>
+        </div>
+
         <div class="scenic-modal-actions">
           <a class="glass-cta glass-cta-sm" href="past-projects.html">All Past Projects</a>
           <a class="glass-cta glass-cta-sm" href="index.html">← Back to Portfolio</a>
