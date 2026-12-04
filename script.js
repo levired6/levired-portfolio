@@ -98,8 +98,8 @@ document.addEventListener('DOMContentLoaded', function () {
       isZoomed = zoomed;
       stageBtn.classList.toggle('is-zoomed', isZoomed);
       zoomBadge.textContent = isZoomed
-        ? 'Full view active (click to fill frame)'
-        : 'Click image for full / up-close view';
+        ? 'Zoomed in (click to zoom out)'
+        : 'Click image to zoom in';
     }
 
     function renderSlide(index) {

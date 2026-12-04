@@ -553,7 +553,7 @@ body.scenic-archive .scenic-viewer {
   margin-top: 18px;
 }
 
-/* Fixed uniform height so every photo renders at the exact same scale */
+/* Fixed uniform height; starts zoomed out so the entire photo is visible */
 body.scenic-archive .scenic-stage-btn {
   position: relative;
   display: block;
@@ -576,7 +576,7 @@ body.scenic-archive .scenic-stage-btn:hover {
 body.scenic-archive .scenic-stage-img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
   transition: transform 0.35s ease;
 }
@@ -585,15 +585,14 @@ body.scenic-archive .scenic-stage-btn:hover .scenic-stage-img {
   transform: scale(1.03);
 }
 
-/* Up-close inspection mode: full uncropped framing inside uniform frame */
+/* Zoomed-in inspection state on click */
 body.scenic-archive .scenic-stage-btn.is-zoomed {
   cursor: zoom-out;
   border-color: rgba(103, 232, 249, 0.7);
 }
 
 body.scenic-archive .scenic-stage-btn.is-zoomed .scenic-stage-img {
-  object-fit: contain;
-  transform: scale(1.02);
+  transform: scale(1.65);
 }
 
 body.scenic-archive .scenic-stage-badge {
