@@ -1,33 +1,19 @@
+# Levi Redinger — Portfolio
 
-# levired — Portfolio
+Personal developer portfolio hosted on GitHub Pages: **https://levired6.github.io/levired-portfolio**
 
-A responsive portfolio with hover and scroll animations. Edited in Visual Studio Code, preview with Live Server.
+Built with semantic HTML, CSS, and vanilla JavaScript for responsive layout, scroll-reveal motion, and case-study navigation.
 
-Files included
-- index.html — homepage with hero, projects, about, contact
-- project-case-study.html — separate case study page
-- styles.css — responsive, accessible styles and animations
-- script.js — nav, scroll reveal, small interactions
-- .gitignore
+## What's Inside
 
-Getting started in VS Code
- Install the "Live Server" extension (Ritwick Dey) for instant local preview.
- Right-click `index.html` and choose "Open with Live Server" (or run it from the status bar).
+- `index.html` — Splash/hero intro, featured projects, about section, and contact
+- `resume.html` & `education-certifications.html` — Experience, leadership background, and credentials (CareerFoundry & StackFuel)
+- `past-projects.html` — Archive of earlier work experiences
+- `project-case-study-fox-haven.html`, `project-case-study-myflix.html`, `project-case-study-NearMe.html`, `project-case-study-pokedex.html`, `project-case-study-pro-chat-native.html` — Project breakdowns
+- `styles.css` & `script.js` — Styling, animations, and UI interactions
+- `images/` — Media assets
 
-Recommended VS Code extensions
-- Live Server
-- Prettier (formatting)
-- HTML/CSS/JS language support (built-in)
-- GitLens (optional)
+## Contact
 
-Optional: Use the gh-pages branch and an npm script (if you add a build step later).
-
-Performance & accessibility tips
-- Optimize images (export @2x only where needed, or use WebP).
-- Run Lighthouse in Chrome devtools and aim for >80 performance score.
-- Use proper ALT text for all images and ensure color contrast >= 4.5:1 for body text.
-
-Customizations to consider
-- Add a CSS variables theme and toggle light/dark mode.
-- Integrate Netlify Forms, Formspree, or a serverless function for contact submissions.
-- Swap to a static site generator (Eleventy, Next.js) if you want Markdown-driven case studies.
+- Email: [levi.j.redinger@gmail.com](mailto:levi.j.redinger@gmail.com)
+- GitHub: [github.com/levired6](https://github.com/levired6)
